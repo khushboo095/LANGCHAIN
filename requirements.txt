@@ -1,6 +1,1 @@
-huggingface_hub
-python-dotenv
-langchain 
-
-langchain-huggingface
-langchain-nvidia-ai-endpoints 
+c
